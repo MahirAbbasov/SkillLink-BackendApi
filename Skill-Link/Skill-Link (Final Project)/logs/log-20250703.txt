@@ -1,0 +1,101 @@
+[2025-07-03 02:02:44 ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentNullException: Value cannot be null. (Parameter 'entity')
+   at Microsoft.EntityFrameworkCore.Utilities.Check.NotNull[T](T value, String parameterName)
+   at Microsoft.EntityFrameworkCore.Internal.InternalDbSet`1.Remove(TEntity entity)
+   at Skill_Link__Final_Project_.Service.UserReportService.DeleteReportAsync(String id) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Service\UserReportService.cs:line 67
+   at Skill_Link__Final_Project_.Controllers.UserReportController.DeleteReportAsync(String id) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Controllers\UserReportController.cs:line 46
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2025-07-03 02:10:33 ERR] An unhandled exception has occurred while executing the request.
+System.Exception: You have already complained
+   at Skill_Link__Final_Project_.Service.UserReportService.CreateReportAsync(UserReportCreateDto dto) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Service\UserReportService.cs:line 36
+   at Skill_Link__Final_Project_.Controllers.UserReportController.Create(UserReportCreateDto dto) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Controllers\UserReportController.cs:line 28
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2025-07-03 02:12:05 WRN] Created SubCategory Test123456789
+[2025-07-03 02:12:31 WRN] Updated SubCategory from UI Design to UI Design2
+[2025-07-03 02:12:38 WRN] Updated SubCategory from UI Design2 to UI Design2
+[2025-07-03 02:12:50 WRN] Updated SubCategory from UI Design2 to UI Design
+[2025-07-03 02:16:00 ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Exist SubCategory Name
+   at Skill_Link__Final_Project_.Service.SubCategoryService.CreateAsync(SubCategoryCreateDto data) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Service\SubCategoryService.cs:line 29
+   at Skill_Link__Final_Project_.Controllers.SubCategoryController.Create(SubCategoryCreateDto request) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Controllers\SubCategoryController.cs:line 23
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2025-07-03 02:16:05 WRN] Created SubCategory Test987
+[2025-07-03 02:17:36 WRN] Created SubCategory 123Test
+[2025-07-03 02:19:54 WRN] Deleted SubCategory Test123456789
+[2025-07-03 02:19:55 WRN] Deleted SubCategory 123Test
+[2025-07-03 02:20:06 WRN] Deleted SubCategory Test for log321
+[2025-07-03 02:20:07 WRN] Deleted SubCategory Test
+[2025-07-03 02:20:08 WRN] Deleted SubCategory Test232
+[2025-07-03 02:20:10 WRN] Deleted SubCategory Test987
+[2025-07-03 02:20:18 WRN] Deleted SubCategory Language Tests
+[2025-07-03 02:20:20 WRN] Deleted SubCategory Language Tests
+[2025-07-03 02:23:49 WRN] Created SubCategory TestCreate
+[2025-07-03 02:29:41 WRN] Deleted SubCategory TestCreate
+[2025-07-03 02:29:54 WRN] Created SubCategory Test Create
+[2025-07-03 02:31:50 WRN] Created SubCategory TesCreate
+[2025-07-03 02:34:02 WRN] Created SubCategory Test345
+[2025-07-03 02:39:53 WRN] Created SubCategory 345Test
+[2025-07-03 02:40:58 WRN] Deleted SubCategory 345Test
+[2025-07-03 02:40:58 WRN] Deleted SubCategory Test345
+[2025-07-03 02:40:59 WRN] Deleted SubCategory TesCreate
+[2025-07-03 02:41:13 WRN] Created SubCategory Test123
+[2025-07-03 02:43:52 ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Exist SubCategory Name
+   at Skill_Link__Final_Project_.Service.SubCategoryService.CreateAsync(SubCategoryCreateDto data) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Service\SubCategoryService.cs:line 29
+   at Skill_Link__Final_Project_.Controllers.SubCategoryController.Create(SubCategoryCreateDto request) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Controllers\SubCategoryController.cs:line 23
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2025-07-03 02:44:14 ERR] An unhandled exception has occurred while executing the request.
+System.Exception: Exist SubCategory Name
+   at Skill_Link__Final_Project_.Service.SubCategoryService.CreateAsync(SubCategoryCreateDto data) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Service\SubCategoryService.cs:line 29
+   at Skill_Link__Final_Project_.Controllers.SubCategoryController.Create(SubCategoryCreateDto request) in C:\Users\Hp\Desktop\SkiLLLink-Backend\SkillLink-Backend-FinalProject\Skill-Link\Skill-Link (Final Project)\Controllers\SubCategoryController.cs:line 23
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[2025-07-03 02:44:27 WRN] Created SubCategory Test Create123
+[2025-07-03 02:44:41 WRN] Deleted SubCategory Test123
+[2025-07-03 02:44:45 WRN] Deleted SubCategory Test Create123
+[2025-07-03 02:44:58 WRN] Created SubCategory SubCategoyName
+[2025-07-03 02:45:02 WRN] Deleted SubCategory SubCategoyName

@@ -1,0 +1,3 @@
+[2025-07-02 23:05:46 WRN] DeleteRole: Attempt to delete the only 'Member' role from user 36a8d5c8-990c-40dc-8367-a0ea4f10165b
+[2025-07-02 23:07:05 WRN] Specialization Updated  Game Designer34
+[2025-07-02 23:07:40 WRN] Specialization Updated  Game Designer

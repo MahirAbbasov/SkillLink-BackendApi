@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\controllers\\likecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\controllers\\likecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\service\\likeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\service\\likeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\service\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\service\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\service\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\service\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\service\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\service\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\service\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\service\\subcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\service\\subcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\service\\userfollowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\service\\userfollowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\controllers\\userfollowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\controllers\\userfollowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|c:\\users\\hp\\desktop\\skilllink-backend\\skilllink-backend-finalproject\\skill-link\\skill-link (final project)\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4AF27E4B-9E3E-4C41-A91C-18AD2850E8C8}|Skill-Link (Final Project)\\Skill-Link (Final Project).csproj|solutionrelative:skill-link (final project)\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LikeService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\LikeService.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Service\\LikeService.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\LikeService.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Service\\LikeService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAASwFMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LikeController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\LikeController.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Controllers\\LikeController.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\LikeController.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Controllers\\LikeController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAawBwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAmwEoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SubCategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\SubCategoryService.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Service\\SubCategoryService.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\SubCategoryService.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Service\\SubCategoryService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAawFwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Service\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\CategoryService.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Service\\CategoryService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAmwFAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\NotificationService.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Service\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\NotificationService.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Service\\NotificationService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAEwDEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\PostController.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Controllers\\PostController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwCQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserFollowService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\UserFollowService.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Service\\UserFollowService.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\UserFollowService.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Service\\UserFollowService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAASwC8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserFollowController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\UserFollowController.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Controllers\\UserFollowController.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\UserFollowController.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Controllers\\UserFollowController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PostService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\PostService.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Service\\PostService.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\PostService.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Service\\PostService.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAASwNAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T20:52:04.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\appsettings.Development.json",
+              "RelativeToolTip": "Skill-Link (Final Project)\\appsettings.Development.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-04T20:16:34.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\AccountService.cs",
+              "RelativeDocumentMoniker": "Skill-Link (Final Project)\\Service\\AccountService.cs",
+              "ToolTip": "C:\\Users\\Hp\\Desktop\\SkiLLLink-Backend\\SkillLink-Backend-FinalProject\\Skill-Link\\Skill-Link (Final Project)\\Service\\AccountService.cs",
+              "RelativeToolTip": "Skill-Link (Final Project)\\Service\\AccountService.cs",
+              "ViewState": "AgIAAG0BAAAAAAAAAAASwIABAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T16:24:35.413Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
